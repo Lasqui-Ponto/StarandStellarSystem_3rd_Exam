@@ -1,0 +1,37 @@
+# OS 관련 임시 파일
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 개발 도구 설정
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 대용량 데이터 및 결과물 폴더 (시뮬레이션 데이터 등)
+data/
+mesa_data/
+data_source/
+figures/
+report/
+
+# 파이썬 가상환경 및 캐시 파일
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.ipynb
+
+# 로그 및 런타임 결과물
+*.log
+*.tmp
+*.temp
